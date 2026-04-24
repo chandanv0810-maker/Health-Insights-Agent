@@ -1,0 +1,11 @@
+{
+  "name": "HealthGuardian AI",
+  "description": "An AI-powered health agent that analyzes symptoms and medical reports to provide immediate precautions and guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Analysis",
+    "Image Recognition"
+  ]
+}
